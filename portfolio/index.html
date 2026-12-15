@@ -1,0 +1,34 @@
+---
+layout: default
+title: Portfolio
+nav: portfolio
+permalink: /portfolio/
+---
+
+<section class="hero">
+  <div class="container">
+    <h1>Portfolio</h1>
+    <nav class="portfolio-jump-nav" id="portfolio-jump-nav" aria-label="Portfolio sections"></nav>
+  </div>
+</section>
+
+<main class="container portfolio-main" id="portfolio-main"></main>
+
+<div class="modal-backdrop" id="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+  <div class="modal">
+    <div class="modal-cover">
+      <img id="modal-img" src="" alt="" />
+      <button class="modal-close" id="modal-close" type="button" aria-label="Close">×</button>
+    </div>
+    <div class="modal-content">
+      <div class="card-subtitle" id="modal-subtitle"></div>
+      <h3 id="modal-title"></h3>
+      <p id="modal-details"></p>
+      <div class="card-tags" id="modal-tags"></div>
+      <div class="card-actions" id="modal-links"></div>
+    </div>
+  </div>
+</div>
+
+<script src="{{ '/portfolio/projects.js' | relative_url }}"></script>
+<script src="{{ '/portfolio/app.js' | relative_url }}"></script>

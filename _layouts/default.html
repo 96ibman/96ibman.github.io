@@ -1,20 +1,88 @@
 <!DOCTYPE html>
-<html lang="{{ page.lang | default: site.lang | default: "en" }}">
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>{% if page.title %}{{ page.title }} | {{ site.title }}{% else %}{{ site.title }}{% endif %}</title>
+  {%- seo title=false -%}
+  {%- feed_meta -%}
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}" />
+  <script>
+    (function () {
+      if (localStorage.getItem("site-theme") === "dark") {
+        document.documentElement.setAttribute("data-theme", "dark");
+      }
+    })();
+  </script>
+  {% if page.layout == "post" or page.math %}
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [["$", "$"], ["\\(", "\\)"]],
+        displayMath: [["$$", "$$"], ["\\[", "\\]"]]
+      }
+    };
+  </script>
+  <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+  {% endif %}
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="{{ '/' | relative_url }}">Ibrahim Nasser</a>
+      <nav class="main-nav" aria-label="Primary navigation">
+        <a href="{{ '/' | relative_url }}"{% if page.nav == "home" %} class="active"{% endif %}>Home</a>
+        <a href="{{ '/portfolio/' | relative_url }}"{% if page.nav == "portfolio" %} class="active"{% endif %}>Portfolio</a>
+        <a href="{{ '/blog/' | relative_url }}"{% if page.nav == "blog" or page.layout == "post" %} class="active"{% endif %}>Blog</a>
+      </nav>
+      <button class="theme-toggle" id="theme-toggle" type="button" title="Toggle theme" aria-label="Toggle theme">☾</button>
+    </div>
+  </header>
 
-  {%- include head.html -%}
+  {{ content }}
 
-  <body>
-
-    {%- include header.html -%}
-
-    <main class="page-content" aria-label="Content">
-      <div class="wrapper">
-        {{ content }}
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>© {{ "now" | date: "%Y" }} Ibrahim Nasser</span>
+      <div class="footer-links">
+        <a href="{{ '/' | relative_url }}">Home</a>
+        <span>·</span>
+        <a href="{{ '/portfolio/' | relative_url }}">Portfolio</a>
+        <span>·</span>
+        <a href="{{ '/blog/' | relative_url }}">Blog</a>
+        <span>·</span>
+        <a href="https://github.com/96ibman" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <span>·</span>
+        <a href="https://www.linkedin.com/in/ibrahimnasser96/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
       </div>
-    </main>
+    </div>
+  </footer>
 
-    {%- include footer.html -%}
-
-  </body>
-
+  <script>
+    (function () {
+      var btn = document.getElementById("theme-toggle");
+      if (!btn) return;
+      function syncIcon() {
+        var isDark = document.documentElement.getAttribute("data-theme") === "dark";
+        btn.textContent = isDark ? "☀" : "☾";
+        btn.setAttribute("aria-label", isDark ? "Switch to light mode" : "Switch to dark mode");
+      }
+      syncIcon();
+      btn.addEventListener("click", function () {
+        var isDark = document.documentElement.getAttribute("data-theme") === "dark";
+        if (isDark) {
+          document.documentElement.removeAttribute("data-theme");
+          localStorage.setItem("site-theme", "light");
+        } else {
+          document.documentElement.setAttribute("data-theme", "dark");
+          localStorage.setItem("site-theme", "dark");
+        }
+        syncIcon();
+      });
+    })();
+  </script>
+</body>
 </html>
