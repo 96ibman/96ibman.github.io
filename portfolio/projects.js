@@ -2,7 +2,7 @@ window.PORTFOLIO_SECTIONS = [
   {
     id: "publication",
     title: "Publication",
-    description: "Peer-reviewed conference paper published in IEEE.",
+    description: "Peer-reviewed IEEE paper.",
     items: [
       {
         slug: "publication-picict",
@@ -23,7 +23,7 @@ window.PORTFOLIO_SECTIONS = [
   {
     id: "masters-projects",
     title: "Master's Projects",
-    description: "10-ECTS graduate research and systems projects at FAU Erlangen-Nürnberg.",
+    description: "Graduate projects at FAU.",
     items: [
       {
         slug: "htr-vlm",
@@ -59,7 +59,7 @@ window.PORTFOLIO_SECTIONS = [
   {
     id: "masters-seminar",
     title: "Master's Seminar",
-    description: "Graduate seminar paper and presentation at FAU.",
+    description: "Graduate seminar at FAU.",
     items: [
       {
         slug: "semantic-web-seminar",
@@ -80,9 +80,58 @@ window.PORTFOLIO_SECTIONS = [
     ]
   },
   {
+    id: "bachelors-projects",
+    title: "Bachelor's Projects",
+    description: "Modernized Java B.Eng. projects.",
+    items: [
+      {
+        slug: "dfa-simulator",
+        title: "DFA Simulator",
+        subtitle: "Automata · Java Desktop App",
+        image: "/assets/images/portfolio/dfa-simulator.jpg",
+        summary:
+          "Interactive desktop app for building, validating, and simulating Deterministic Finite Automata with live state-graph updates and step-by-step string derivations.",
+        details:
+          "Lets users define transition tables, initial states, and accepting states while automatically verifying totality and determinism. Updates the state diagram live as you edit, traces full input string derivations with the final reached state highlighted, includes sample regular languages, and supports saving/loading custom DFAs.",
+        tags: ["Java", "Maven", "Automata", "Desktop"],
+        links: [
+          { label: "GitHub", url: "https://github.com/96ibman/dfa-simulator", primary: true }
+        ]
+      },
+      {
+        slug: "discrete-structures-toolkit",
+        title: "Discrete Structures Toolkit",
+        subtitle: "Discrete Structures · Java Desktop App",
+        image: "/assets/images/portfolio/discrete-structures-toolkit.jpg",
+        summary:
+          "Interactive desktop toolkit for exploring binary relations, Boolean adjacency matrices, equivalence classes, and function properties.",
+        details:
+          "Supports defining binary relations over finite sets, inspecting their Boolean adjacency matrices, checking reflexivity, symmetry, transitivity, and equivalence classes, and analyzing functions for injectivity, surjectivity, bijectivity, images/pre-images, and function composition.",
+        tags: ["Java", "Maven", "Discrete Math", "Desktop"],
+        links: [
+          { label: "GitHub", url: "https://github.com/96ibman/discrete-structures-toolkit", primary: true }
+        ]
+      },
+      {
+        slug: "java2d-graphics-studio",
+        title: "Java2D Graphics Studio",
+        subtitle: "Computer Graphics · Java2D Desktop App",
+        image: "/assets/images/portfolio/java2d-graphics-studio.jpg",
+        summary:
+          "Interactive 2D graphics studio covering vector primitives, homogeneous-coordinate affine transformations, and stack-based Turtle Graphics.",
+        details:
+          "Models coordinate-based vector shapes with styling and serialization, composes 3x3 homogeneous affine transformations (translation, pivot rotation, fixed-point scaling, reflection), and includes a recursive stack-based Turtle Graphics engine for branching drawings.",
+        tags: ["Java", "Java2D", "Computer Graphics", "Maven"],
+        links: [
+          { label: "GitHub", url: "https://github.com/96ibman/java2d-graphics-studio", primary: true }
+        ]
+      }
+    ]
+  },
+  {
     id: "academia",
     title: "Academia",
-    description: "Open-source LaTeX books, Quarto documentation, and course notes authored during my M.Sc. and TA roles.",
+    description: "Open-source LaTeX books, Quarto, and course notes.",
     items: [
       {
         slug: "symbolic-ai",
@@ -189,7 +238,7 @@ window.PORTFOLIO_SECTIONS = [
   {
     id: "deep-learning",
     title: "Deep Learning",
-    description: "End-to-end NLP, vision-language, and computer vision web apps deployed with FastAPI, Streamlit, Gradio, and Flask.",
+    description: "End-to-end, FastAPI, Streamlit, Gradio, Flask.",
     items: [
       {
         slug: "fastapi-sentiment",
@@ -285,7 +334,7 @@ window.PORTFOLIO_SECTIONS = [
   {
     id: "dev",
     title: "Dev",
-    description: "Full-stack and frontend web applications.",
+    description: "Full-stack and frontend apps.",
     items: [
       {
         slug: "openmacros",
@@ -321,7 +370,7 @@ window.PORTFOLIO_SECTIONS = [
   {
     id: "other",
     title: "Other",
-    description: "Developer utilities, MCP tooling, and LaTeX automation.",
+    description: "Tooling and automation.",
     items: [
       {
         slug: "wortex",
