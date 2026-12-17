@@ -29,7 +29,7 @@ window.PORTFOLIO_SECTIONS = [
         slug: "htr-vlm",
         title: "Visual Grounding in Handwritten Text Recognition",
         subtitle: "Pattern Recognition Lab · FAU",
-        image: "/assets/images/portfolio/htr-vlm.jpg",
+        image: "/assets/images/portfolio/htr-vlm.svg",
         summary:
           "Benchmarked open-weight VLMs (Qwen2-VL, Qwen3-VL) against PaddleOCR and Tesseract on historical and modern handwriting under controlled synthetic degradation.",
         details:
@@ -244,7 +244,7 @@ window.PORTFOLIO_SECTIONS = [
         slug: "fastapi-sentiment",
         title: "Sentiment Analysis API & App",
         subtitle: "DistilBERT · FastAPI · Streamlit",
-        image: "/assets/images/portfolio/fastapi-sentiment.jpg",
+        image: "/assets/images/portfolio/fastapi-sentiment.svg",
         summary:
           "Interactive Streamlit frontend backed by a FastAPI REST API serving Hugging Face DistilBERT (SST-2) for real-time sentiment classification.",
         details:
@@ -274,7 +274,7 @@ window.PORTFOLIO_SECTIONS = [
         slug: "image-captioning",
         title: "AI Image Captioning",
         subtitle: "BLIP VLM · Gradio · HF Spaces",
-        image: "/assets/images/portfolio/image-captioning.jpg",
+        image: "/assets/images/portfolio/image-captioning.svg",
         summary:
           "Gradio app powered by Hugging Face's pre-trained BLIP vision-language model to generate natural language captions for uploaded images.",
         details:
@@ -289,7 +289,7 @@ window.PORTFOLIO_SECTIONS = [
         slug: "cats-vs-dogs",
         title: "Cats vs. Dogs Classification",
         subtitle: "MobileNetV2 · Streamlit",
-        image: "/assets/images/portfolio/cats-vs-dogs.jpg",
+        image: "/assets/images/portfolio/cats-vs-dogs.svg",
         summary:
           "End-to-end transfer learning image classifier using MobileNetV2 with data augmentation, served through a Streamlit web app.",
         details:
@@ -376,7 +376,7 @@ window.PORTFOLIO_SECTIONS = [
         slug: "wortex",
         title: "WorTeX",
         subtitle: "Python MCP Server · LaTeX",
-        image: "/assets/images/portfolio/wortex.jpg",
+        image: "/assets/images/portfolio/wortex.svg",
         summary:
           "Python MCP server that connects your preferred LLM to a structured German vocabulary dictionary compiled cleanly with LaTeX.",
         details:
@@ -390,7 +390,7 @@ window.PORTFOLIO_SECTIONS = [
         slug: "resume-boilerplate",
         title: "Minimalist Resume Boilerplate",
         subtitle: "YAML · LaTeX Automation",
-        image: "/assets/images/portfolio/resume-boilerplate.jpg",
+        image: "/assets/images/portfolio/resume-boilerplate.svg",
         summary:
           "Data-driven resume generator that separates content (YAML) from presentation (LaTeX) to produce version-controlled PDF resumes in one command.",
         details:

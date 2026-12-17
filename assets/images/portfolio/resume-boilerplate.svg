@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-label="Resume Boilerplate Build Pipeline Diagram">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#475569" />
+    </marker>
+    <marker id="arrIndigo" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#4F46E5" />
+    </marker>
+
+    <filter id="shadow" x="-8%" y="-8%" width="116%" height="120%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#0F172A" flood-opacity="0.07" />
+    </filter>
+
+    <style>
+      .sans { font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: "JetBrains Mono", Consolas, "Courier New", monospace; }
+      .col-label { font-size: 16px; font-weight: 700; fill: #64748B; letter-spacing: 1.5px; }
+      .file-title { font-size: 16px; font-weight: 700; fill: #92400E; }
+      .code-key { font-size: 16px; font-weight: 700; fill: #B45309; }
+      .code-val { font-size: 16px; font-weight: 500; fill: #1E293B; }
+      .tool-text { font-size: 22px; font-weight: 700; fill: #312E81; }
+      .pdf-badge { font-size: 13px; font-weight: 800; fill: #FFFFFF; letter-spacing: 0.8px; }
+      .pdf-sec { font-size: 11px; font-weight: 800; fill: #0F172A; letter-spacing: 1px; }
+    </style>
+  </defs>
+
+  <!-- Clean 16:9 background -->
+  <rect width="1280" height="720" fill="#F8FAFC" />
+
+  <!-- Column Labels -->
+  <text x="234" y="132" text-anchor="middle" class="sans col-label">EDIT YAML</text>
+  <text x="636" y="132" text-anchor="middle" class="sans col-label">BUILD MACHINERY</text>
+  <text x="1042" y="132" text-anchor="middle" class="sans col-label">PDF OUTPUT</text>
+
+  <!-- ========================================= -->
+  <!-- 1. EDITABLE YAML CARD (x=64, w=340)       -->
+  <!-- ========================================= -->
+  <g filter="url(#shadow)">
+    <rect x="64" y="210" width="340" height="300" rx="18" fill="#FFFFFF" stroke="#D97706" stroke-width="2.5" />
+    <!-- Top editor bar -->
+    <path d="M 64 228 Q 64 210 82 210 L 386 210 Q 404 210 404 228 L 404 260 L 64 260 Z" fill="#FEF3C7" />
+    <line x1="64" y1="260" x2="404" y2="260" stroke="#FDE68A" stroke-width="1.5" />
+
+    <!-- Window dots + filename -->
+    <circle cx="90" cy="235" r="5" fill="#F59E0B" />
+    <circle cx="108" cy="235" r="5" fill="#FBBF24" />
+    <circle cx="126" cy="235" r="5" fill="#FDE68A" />
+    <text x="234" y="241" text-anchor="middle" class="mono file-title">details.yml</text>
+
+    <!-- Clean YAML snippet -->
+    <text x="88" y="300" class="mono code-key">name:</text>
+    <text x="150" y="300" class="mono code-val">Jane Doe</text>
+
+    <text x="88" y="332" class="mono code-key">role:</text>
+    <text x="150" y="332" class="mono code-val">AI Engineer</text>
+
+    <text x="88" y="368" class="mono code-key">education:</text>
+    <text x="104" y="396" class="mono code-val">- M.Sc. AI</text>
+
+    <text x="88" y="432" class="mono code-key">skills:</text>
+    <text x="104" y="460" class="mono code-val">- Python, LaTeX</text>
+
+    <!-- Subtle blinking cursor cue -->
+    <rect x="260" y="446" width="3" height="18" rx="1.5" fill="#D97706" />
+  </g>
+
+  <!-- ========================================= -->
+  <!-- 2. BUILD MACHINERY (x=496, w=280)         -->
+  <!-- ========================================= -->
+  <g filter="url(#shadow)">
+    <rect x="496" y="210" width="280" height="300" rx="18" fill="#EEF2FF" stroke="#4F46E5" stroke-width="2.5" />
+
+    <!-- Make -->
+    <rect x="526" y="240" width="220" height="62" rx="12" fill="#FFFFFF" stroke="#C7D2FE" stroke-width="1.8" />
+    <text x="636" y="279" text-anchor="middle" class="mono tool-text">Make</text>
+
+    <!-- Down connector -->
+    <line x1="636" y1="302" x2="636" y2="322" stroke="#6366F1" stroke-width="2.5" />
+
+    <!-- Pandoc -->
+    <rect x="526" y="328" width="220" height="62" rx="12" fill="#FFFFFF" stroke="#C7D2FE" stroke-width="1.8" />
+    <text x="636" y="367" text-anchor="middle" class="mono tool-text">Pandoc</text>
+
+    <!-- Down connector -->
+    <line x1="636" y1="390" x2="636" y2="410" stroke="#6366F1" stroke-width="2.5" />
+
+    <!-- pdfLaTeX -->
+    <rect x="526" y="416" width="220" height="62" rx="12" fill="#FFFFFF" stroke="#C7D2FE" stroke-width="1.8" />
+    <text x="636" y="455" text-anchor="middle" class="mono tool-text">pdfLaTeX</text>
+  </g>
+
+  <!-- ========================================= -->
+  <!-- 3. PDF RESUME OUTPUT (x=896, w=292)       -->
+  <!-- ========================================= -->
+  <g filter="url(#shadow)">
+    <!-- Document page -->
+    <rect x="896" y="176" width="292" height="368" rx="14" fill="#FFFFFF" stroke="#059669" stroke-width="2.5" />
+
+    <!-- Red PDF badge -->
+    <rect x="1116" y="194" width="54" height="26" rx="6" fill="#DC2626" />
+    <text x="1143" y="212" text-anchor="middle" class="sans pdf-badge">PDF</text>
+
+    <!-- Resume Header Skeleton -->
+    <rect x="924" y="202" width="136" height="16" rx="4" fill="#0F172A" />
+    <rect x="924" y="226" width="96" height="9" rx="3" fill="#64748B" />
+    <line x1="924" y1="250" x2="1160" y2="250" stroke="#CBD5E1" stroke-width="1.5" />
+
+    <!-- Section 1: Experience -->
+    <text x="924" y="274" class="sans pdf-sec">EXPERIENCE</text>
+    <rect x="924" y="284" width="150" height="9" rx="3" fill="#334155" />
+    <rect x="924" y="300" width="226" height="7" rx="3" fill="#CBD5E1" />
+    <rect x="924" y="314" width="204" height="7" rx="3" fill="#CBD5E1" />
+    <rect x="924" y="328" width="180" height="7" rx="3" fill="#CBD5E1" />
+
+    <!-- Section 2: Education -->
+    <text x="924" y="364" class="sans pdf-sec">EDUCATION</text>
+    <rect x="924" y="374" width="132" height="9" rx="3" fill="#334155" />
+    <rect x="924" y="390" width="218" height="7" rx="3" fill="#CBD5E1" />
+    <rect x="924" y="404" width="172" height="7" rx="3" fill="#CBD5E1" />
+
+    <!-- Section 3: Skills -->
+    <text x="924" y="440" class="sans pdf-sec">SKILLS</text>
+    <rect x="924" y="452" width="62" height="18" rx="9" fill="#ECFDF5" stroke="#6EE7B7" stroke-width="1" />
+    <rect x="994" y="452" width="76" height="18" rx="9" fill="#ECFDF5" stroke="#6EE7B7" stroke-width="1" />
+    <rect x="1078" y="452" width="66" height="18" rx="9" fill="#ECFDF5" stroke="#6EE7B7" stroke-width="1" />
+    <rect x="924" y="478" width="84" height="18" rx="9" fill="#ECFDF5" stroke="#6EE7B7" stroke-width="1" />
+    <rect x="1016" y="478" width="68" height="18" rx="9" fill="#ECFDF5" stroke="#6EE7B7" stroke-width="1" />
+  </g>
+
+  <!-- ========================================= -->
+  <!-- ARROWS                                    -->
+  <!-- ========================================= -->
+  <line x1="404" y1="360" x2="484" y2="360" stroke="#475569" stroke-width="3.2" marker-end="url(#arr)" />
+  <line x1="776" y1="360" x2="884" y2="360" stroke="#4F46E5" stroke-width="3.2" marker-end="url(#arrIndigo)" />
+</svg>

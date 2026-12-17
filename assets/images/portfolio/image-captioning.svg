@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-label="Image Captioning Pipeline Diagram">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#475569" />
+    </marker>
+    <marker id="arrIndigo" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#4F46E5" />
+    </marker>
+
+    <filter id="shadow" x="-8%" y="-8%" width="116%" height="120%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#0F172A" flood-opacity="0.07" />
+    </filter>
+
+    <linearGradient id="skyGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#BAE6FD" />
+      <stop offset="100%" stop-color="#FEF3C7" />
+    </linearGradient>
+
+    <clipPath id="photoClip">
+      <rect x="0" y="0" width="300" height="200" rx="10" />
+    </clipPath>
+
+    <!-- Reusable dummy placeholder image (300x200) -->
+    <g id="samplePhoto" clip-path="url(#photoClip)">
+      <!-- Sky -->
+      <rect x="0" y="0" width="300" height="200" fill="url(#skyGrad)" />
+      <!-- Sun -->
+      <circle cx="232" cy="54" r="24" fill="#FBBF24" />
+      <!-- Back mountain -->
+      <polygon points="95,152 195,58 295,152" fill="#64748B" />
+      <!-- Front mountain -->
+      <polygon points="-10,152 105,68 215,152" fill="#334155" />
+      <!-- Snow cap -->
+      <polygon points="105,68 85,84 98,82 105,90 113,82 125,84" fill="#F8FAFC" />
+      <!-- Ground / Meadow -->
+      <rect x="0" y="148" width="300" height="52" fill="#10B981" />
+      <!-- Calm Lake -->
+      <ellipse cx="190" cy="176" rx="88" ry="18" fill="#38BDF8" opacity="0.85" />
+      <!-- Pine Tree 1 -->
+      <rect x="44" y="156" width="6" height="16" fill="#78350F" />
+      <polygon points="47,120 30,158 64,158" fill="#047857" />
+      <!-- Pine Tree 2 -->
+      <rect x="76" y="160" width="5" height="14" fill="#78350F" />
+      <polygon points="78.5,132 65,162 92,162" fill="#065F46" />
+    </g>
+
+    <style>
+      .sans { font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+      .col-label { font-size: 16px; font-weight: 700; fill: #64748B; letter-spacing: 1.5px; }
+      .block-text { font-size: 26px; font-weight: 700; }
+      .sub-text { font-size: 16px; font-weight: 600; }
+      .caption-text { font-size: 17px; font-weight: 600; fill: #0F172A; font-style: italic; }
+    </style>
+  </defs>
+
+  <!-- Clean 16:9 background -->
+  <rect width="1280" height="720" fill="#F8FAFC" />
+
+  <!-- Column Labels -->
+  <text x="234" y="138" text-anchor="middle" class="sans col-label">INPUT IMAGE</text>
+  <text x="626" y="138" text-anchor="middle" class="sans col-label">MODEL</text>
+  <text x="1034" y="138" text-anchor="middle" class="sans col-label">OUTPUT</text>
+
+  <!-- ========================================= -->
+  <!-- 1. INPUT IMAGE CARD (x=64, w=340)         -->
+  <!-- ========================================= -->
+  <g filter="url(#shadow)">
+    <rect x="64" y="242" width="340" height="240" rx="18" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2.5" />
+    <use href="#samplePhoto" x="84" y="262" />
+  </g>
+
+  <!-- ========================================= -->
+  <!-- 2. BLIP TRANSFORMERS BLOCK (x=496, w=260) -->
+  <!-- ========================================= -->
+  <g filter="url(#shadow)">
+    <rect x="496" y="280" width="260" height="164" rx="18" fill="#EEF2FF" stroke="#4F46E5" stroke-width="2.5" />
+    <text x="626" y="352" text-anchor="middle" class="sans block-text" fill="#3730A3">BLIP</text>
+    <rect x="546" y="376" width="160" height="36" rx="18" fill="#E0E7FF" />
+    <text x="626" y="400" text-anchor="middle" class="sans sub-text" fill="#4338CA">Transformers</text>
+  </g>
+
+  <!-- ========================================= -->
+  <!-- 3. OUTPUT CARD: SAME IMAGE + CAPTION      -->
+  <!-- ========================================= -->
+  <g filter="url(#shadow)">
+    <rect x="854" y="196" width="360" height="332" rx="18" fill="#FFFFFF" stroke="#059669" stroke-width="2.5" />
+    <use href="#samplePhoto" x="884" y="218" />
+
+    <!-- Caption box underneath -->
+    <rect x="884" y="436" width="300" height="70" rx="12" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.5" />
+    <text x="1034" y="466" text-anchor="middle" class="sans caption-text">"A sunny mountain landscape</text>
+    <text x="1034" y="490" text-anchor="middle" class="sans caption-text">with pine trees and a lake."</text>
+  </g>
+
+  <!-- ========================================= -->
+  <!-- ARROWS                                    -->
+  <!-- ========================================= -->
+  <line x1="404" y1="362" x2="484" y2="362" stroke="#475569" stroke-width="3.2" marker-end="url(#arr)" />
+  <line x1="756" y1="362" x2="842" y2="362" stroke="#4F46E5" stroke-width="3.2" marker-end="url(#arrIndigo)" />
+</svg>
