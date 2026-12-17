@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-label="Potato Disease Classification Component Diagram">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#475569" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#0D9488" />
+    </marker>
+    <marker id="arrIndigo" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#4F46E5" />
+    </marker>
+
+    <filter id="shadow" x="-8%" y="-8%" width="116%" height="120%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#0F172A" flood-opacity="0.07" />
+    </filter>
+
+    <style>
+      .sans { font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: "JetBrains Mono", Consolas, "Courier New", monospace; }
+      .col-label { font-size: 16px; font-weight: 700; fill: #64748B; letter-spacing: 1.5px; }
+      .block-text { font-size: 24px; font-weight: 700; }
+      .sub-text { font-size: 15px; font-weight: 600; }
+      .class-text { font-size: 18px; font-weight: 700; }
+    </style>
+  </defs>
+
+  <!-- Clean 16:9 background -->
+  <rect width="1280" height="720" fill="#F8FAFC" />
+
+  <!-- Column Labels -->
+  <text x="172" y="182" text-anchor="middle" class="sans col-label">LEAF IMAGE</text>
+  <text x="484" y="182" text-anchor="middle" class="sans col-label">WEB APP</text>
+  <text x="796" y="182" text-anchor="middle" class="sans col-label">MODEL</text>
+  <text x="1108" y="182" text-anchor="middle" class="sans col-label">DIAGNOSIS</text>
+
+  <!-- ========================================= -->
+  <!-- 1. INPUT: VECTOR LEAF CARD (x=60, w=224)  -->
+  <!-- ========================================= -->
+  <g filter="url(#shadow)">
+    <rect x="60" y="232" width="224" height="248" rx="18" fill="#FFFFFF" stroke="#059669" stroke-width="2.5" />
+    <rect x="78" y="250" width="188" height="212" rx="12" fill="#ECFDF5" />
+
+    <!-- Minimalist vector leaf -->
+    <path d="M 172 280 C 218 296, 232 354, 172 418 C 112 354, 126 296, 172 280 Z" fill="#10B981" stroke="#065F46" stroke-width="3" stroke-linejoin="round" />
+    <!-- Central vein & stem -->
+    <line x1="172" y1="292" x2="172" y2="438" stroke="#065F46" stroke-width="3" stroke-linecap="round" />
+    <line x1="172" y1="336" x2="146" y2="322" stroke="#065F46" stroke-width="2.2" stroke-linecap="round" />
+    <line x1="172" y1="352" x2="198" y2="338" stroke="#065F46" stroke-width="2.2" stroke-linecap="round" />
+    <line x1="172" y1="376" x2="148" y2="364" stroke="#065F46" stroke-width="2.2" stroke-linecap="round" />
+    <line x1="172" y1="388" x2="195" y2="376" stroke="#065F46" stroke-width="2.2" stroke-linecap="round" />
+
+    <!-- Subtle blight spots -->
+    <circle cx="152" cy="346" r="8" fill="#92400E" opacity="0.85" />
+    <circle cx="190" cy="364" r="6" fill="#B45309" opacity="0.85" />
+    <circle cx="160" cy="384" r="5" fill="#78350F" opacity="0.8" />
+  </g>
+
+  <!-- ========================================= -->
+  <!-- 2. WEB APP: FLASK (x=372, w=224)          -->
+  <!-- ========================================= -->
+  <g filter="url(#shadow)">
+    <rect x="372" y="278" width="224" height="156" rx="16" fill="#F0FDFA" stroke="#0D9488" stroke-width="2.5" />
+    <text x="484" y="348" text-anchor="middle" class="sans block-text" fill="#115E59">Flask</text>
+    <rect x="414" y="372" width="140" height="32" rx="16" fill="#CCFBF1" />
+    <text x="484" y="393" text-anchor="middle" class="mono sub-text" fill="#0F766E">POST /</text>
+  </g>
+
+  <!-- ========================================= -->
+  <!-- 3. MODEL: CUSTOM CNN (x=684, w=224)       -->
+  <!-- ========================================= -->
+  <g filter="url(#shadow)">
+    <rect x="684" y="278" width="224" height="156" rx="16" fill="#EEF2FF" stroke="#4F46E5" stroke-width="2.5" />
+    <text x="796" y="348" text-anchor="middle" class="sans block-text" fill="#3730A3">Custom CNN</text>
+    <rect x="710" y="372" width="172" height="32" rx="16" fill="#E0E7FF" />
+    <text x="796" y="393" text-anchor="middle" class="sans sub-text" fill="#4338CA">Keras / TF</text>
+  </g>
+
+  <!-- ========================================= -->
+  <!-- 4. OUTPUT: 3-CLASS DIAGNOSIS (x=996,w=224)-->
+  <!-- ========================================= -->
+  <g filter="url(#shadow)">
+    <rect x="996" y="232" width="224" height="248" rx="18" fill="#FFFFFF" stroke="#D97706" stroke-width="2.5" />
+
+    <!-- Class 1: Early Blight (active) -->
+    <rect x="1018" y="260" width="180" height="54" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2" />
+    <text x="1108" y="294" text-anchor="middle" class="sans class-text" fill="#92400E">Early Blight</text>
+
+    <!-- Class 2: Late Blight -->
+    <rect x="1018" y="329" width="180" height="54" rx="12" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5" />
+    <text x="1108" y="363" text-anchor="middle" class="sans class-text" fill="#64748B">Late Blight</text>
+
+    <!-- Class 3: Healthy -->
+    <rect x="1018" y="398" width="180" height="54" rx="12" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5" />
+    <text x="1108" y="432" text-anchor="middle" class="sans class-text" fill="#64748B">Healthy</text>
+  </g>
+
+  <!-- ========================================= -->
+  <!-- ARROWS                                    -->
+  <!-- ========================================= -->
+  <line x1="284" y1="356" x2="362" y2="356" stroke="#475569" stroke-width="3" marker-end="url(#arr)" />
+  <line x1="596" y1="356" x2="674" y2="356" stroke="#0D9488" stroke-width="3" marker-end="url(#arrTeal)" />
+  <line x1="908" y1="356" x2="986" y2="356" stroke="#4F46E5" stroke-width="3" marker-end="url(#arrIndigo)" />
+</svg>

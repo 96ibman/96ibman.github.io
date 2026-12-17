@@ -304,7 +304,7 @@ window.PORTFOLIO_SECTIONS = [
         slug: "flower-recognition",
         title: "Flower Recognition App",
         subtitle: "CNN · Streamlit Cloud",
-        image: "/assets/images/portfolio/flower-recognition.jpg",
+        image: "/assets/images/portfolio/flower-recognition.svg",
         summary:
           "Multi-class flower image classification app built with deep learning and deployed live on Streamlit Community Cloud.",
         details:
@@ -319,7 +319,7 @@ window.PORTFOLIO_SECTIONS = [
         slug: "potato-disease",
         title: "Potato Disease Classification",
         subtitle: "CNN · Flask Web App",
-        image: "/assets/images/portfolio/potato-disease.jpg",
+        image: "/assets/images/portfolio/potato-disease.svg",
         summary:
           "Flask web application serving a convolutional neural network trained to detect plant leaf diseases from images.",
         details:

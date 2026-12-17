@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-label="Flower Recognition Pipeline Diagram">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#475569" />
+    </marker>
+    <marker id="arrIndigo" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#4F46E5" />
+    </marker>
+
+    <filter id="shadow" x="-8%" y="-8%" width="116%" height="120%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#0F172A" flood-opacity="0.07" />
+    </filter>
+
+    <radialGradient id="meadowGrad" cx="50%" cy="45%" r="70%">
+      <stop offset="0%" stop-color="#1E4D2B" />
+      <stop offset="100%" stop-color="#0F2917" />
+    </radialGradient>
+
+    <radialGradient id="centerGrad" cx="40%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#FDE047" />
+      <stop offset="70%" stop-color="#F59E0B" />
+      <stop offset="100%" stop-color="#D97706" />
+    </radialGradient>
+
+    <clipPath id="daisyClip">
+      <rect x="96" y="240" width="276" height="240" rx="12" />
+    </clipPath>
+
+    <style>
+      .sans { font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+      .col-label { font-size: 16px; font-weight: 700; fill: #64748B; letter-spacing: 1.5px; }
+      .block-text { font-size: 25px; font-weight: 700; }
+      .sub-text { font-size: 16px; font-weight: 600; }
+      .out-banner { font-size: 20px; font-weight: 500; fill: #166534; }
+      .out-bold { font-size: 20px; font-weight: 800; fill: #14532D; }
+      .classes-text { font-size: 14px; font-weight: 600; fill: #64748B; }
+    </style>
+  </defs>
+
+  <!-- Clean 16:9 background -->
+  <rect width="1280" height="720" fill="#F8FAFC" />
+
+  <!-- Column Labels -->
+  <text x="234" y="156" text-anchor="middle" class="sans col-label">INPUT IMAGE</text>
+  <text x="626" y="156" text-anchor="middle" class="sans col-label">MODEL</text>
+  <text x="1034" y="156" text-anchor="middle" class="sans col-label">OUTPUT</text>
+
+  <!-- ========================================= -->
+  <!-- 1. INPUT IMAGE: VECTOR DAISY CARD         -->
+  <!-- ========================================= -->
+  <g filter="url(#shadow)">
+    <rect x="74" y="218" width="320" height="284" rx="18" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2.5" />
+
+    <g clip-path="url(#daisyClip)">
+      <!-- Soft bokeh dark meadow background -->
+      <rect x="96" y="240" width="276" height="240" fill="url(#meadowGrad)" />
+      <!-- Subtle soft bokeh circles -->
+      <circle cx="132" cy="276" r="24" fill="#FFFFFF" opacity="0.14" />
+      <circle cx="332" cy="444" r="32" fill="#FDE047" opacity="0.16" />
+      <circle cx="144" cy="436" r="28" fill="#FFFFFF" opacity="0.12" />
+      <circle cx="338" cy="274" r="26" fill="#FFFFFF" opacity="0.14" />
+
+      <!-- Green stem -->
+      <path d="M 234 370 Q 224 426 210 486" fill="none" stroke="#4D7C0F" stroke-width="6" stroke-linecap="round" />
+
+      <!-- Vector Daisy centered at (234, 356) -->
+      <g transform="translate(234, 356)">
+        <!-- 16 crisp white petals -->
+        <ellipse cx="0" cy="-48" rx="10" ry="30" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" transform="rotate(0)" />
+        <ellipse cx="0" cy="-48" rx="10" ry="30" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1" transform="rotate(22.5)" />
+        <ellipse cx="0" cy="-48" rx="10" ry="30" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" transform="rotate(45)" />
+        <ellipse cx="0" cy="-48" rx="10" ry="30" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1" transform="rotate(67.5)" />
+        <ellipse cx="0" cy="-48" rx="10" ry="30" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" transform="rotate(90)" />
+        <ellipse cx="0" cy="-48" rx="10" ry="30" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1" transform="rotate(112.5)" />
+        <ellipse cx="0" cy="-48" rx="10" ry="30" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" transform="rotate(135)" />
+        <ellipse cx="0" cy="-48" rx="10" ry="30" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1" transform="rotate(157.5)" />
+        <ellipse cx="0" cy="-48" rx="10" ry="30" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" transform="rotate(180)" />
+        <ellipse cx="0" cy="-48" rx="10" ry="30" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1" transform="rotate(202.5)" />
+        <ellipse cx="0" cy="-48" rx="10" ry="30" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" transform="rotate(225)" />
+        <ellipse cx="0" cy="-48" rx="10" ry="30" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1" transform="rotate(247.5)" />
+        <ellipse cx="0" cy="-48" rx="10" ry="30" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" transform="rotate(270)" />
+        <ellipse cx="0" cy="-48" rx="10" ry="30" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1" transform="rotate(292.5)" />
+        <ellipse cx="0" cy="-48" rx="10" ry="30" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" transform="rotate(315)" />
+        <ellipse cx="0" cy="-48" rx="10" ry="30" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1" transform="rotate(337.5)" />
+
+        <!-- Golden daisy disc center -->
+        <circle cx="0" cy="0" r="24" fill="url(#centerGrad)" stroke="#D97706" stroke-width="1.5" />
+        <circle cx="-6" cy="-5" r="2.2" fill="#B45309" opacity="0.45" />
+        <circle cx="5" cy="-7" r="2" fill="#B45309" opacity="0.45" />
+        <circle cx="8" cy="4" r="2.2" fill="#B45309" opacity="0.45" />
+        <circle cx="-4" cy="7" r="2" fill="#B45309" opacity="0.45" />
+        <circle cx="0" cy="0" r="2" fill="#B45309" opacity="0.45" />
+      </g>
+    </g>
+  </g>
+
+  <!-- ========================================= -->
+  <!-- 2. CNN MODEL BLOCK                        -->
+  <!-- ========================================= -->
+  <g filter="url(#shadow)">
+    <rect x="490" y="276" width="272" height="168" rx="18" fill="#EEF2FF" stroke="#4F46E5" stroke-width="2.5" />
+    <text x="626" y="348" text-anchor="middle" class="sans block-text" fill="#3730A3">Flower CNN</text>
+    <rect x="526" y="372" width="200" height="36" rx="18" fill="#E0E7FF" />
+    <text x="626" y="396" text-anchor="middle" class="sans sub-text" fill="#4338CA">TensorFlow / Keras</text>
+  </g>
+
+  <!-- ========================================= -->
+  <!-- 3. STREAMLIT OUTPUT BANNER CARD           -->
+  <!-- ========================================= -->
+  <g filter="url(#shadow)">
+    <rect x="854" y="254" width="360" height="212" rx="18" fill="#FFFFFF" stroke="#059669" stroke-width="2.5" />
+
+    <!-- Mint green Streamlit success banner -->
+    <rect x="880" y="294" width="308" height="74" rx="12" fill="#E8FAF0" stroke="#A7F3D0" stroke-width="1.5" />
+    <text x="1034" y="339" text-anchor="middle" class="sans out-banner">
+      I think the flower is <tspan class="out-bold">daisy</tspan>
+    </text>
+
+    <!-- Subtle 5-class label -->
+    <text x="1034" y="408" text-anchor="middle" class="sans classes-text">5-Class Classifier</text>
+    <text x="1034" y="432" text-anchor="middle" class="sans classes-text" fill="#94A3B8">daisy · dandelion · rose · sunflower · tulip</text>
+  </g>
+
+  <!-- ========================================= -->
+  <!-- ARROWS                                    -->
+  <!-- ========================================= -->
+  <line x1="394" y1="360" x2="478" y2="360" stroke="#475569" stroke-width="3.2" marker-end="url(#arr)" />
+  <line x1="762" y1="360" x2="842" y2="360" stroke="#4F46E5" stroke-width="3.2" marker-end="url(#arrIndigo)" />
+</svg>
